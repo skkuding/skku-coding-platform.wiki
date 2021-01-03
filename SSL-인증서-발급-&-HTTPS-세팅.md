@@ -50,7 +50,7 @@ $ docker exec -it oj-backend sh -c "cd /app/deploy; supervisorctl restart nginx"
 ```
 
 ### HTTP -> HTTPS redirection
-강제로 HTTPS로 접속시키려면, `docker-compose.yml` 파일에서 `FORCE_HTTPS=1`의 주석을 해제합니다. (# 제거)  
+강제로 HTTPS로 접속시키려면, `OnlineJudgeDeploy/docker-compose.yml` 파일에서 `FORCE_HTTPS=1`의 주석을 해제합니다. (# 제거)  
 이후, 다음 명령어로 도커 컨테이너에 해당 내용을 적용합니다.
 ```sh
 $ docker-compose up -d
