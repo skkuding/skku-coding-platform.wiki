@@ -7,3 +7,4 @@
 - [Guideline for Beginners](https://github.com/skku-npc/skku-coding-platform/wiki/Guideline-for-Beginners)
 - [Backend](https://github.com/skku-npc/skku-coding-platform/wiki/Backend)
 - [Frontend](https://github.com/skku-npc/skku-coding-platform/wiki/Frontend)
+- [SSL 인증서 발급 & HTTPS 세팅](https://github.com/skku-npc/skku-coding-platform/wiki/SSL-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EB%B0%9C%EA%B8%89-&-HTTPS-%EC%84%B8%ED%8C%85)
