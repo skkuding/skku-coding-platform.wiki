@@ -5,7 +5,7 @@ SKKU Coding Platform은 궁극적으로 학생들이 자신의 코딩 능력을 
 기존 Qingdao OJ의 UI는 시각적인 면 뿐만 아니라 기능 상에서도 우리의 목적과 맞지 않는 점들이 있습니다. 따라서 "코딩 능력 평가"라는 목적에 초점을 맞춰 UI를 개편하고, 전체적인 디자인이 학교의 특징을 잘 살릴 수 있도록 수정하고자 합니다. [Figma에서 제작 중인 디자인](https://www.figma.com/file/rnVzfaQK5WaC9iybeAEeZQ/Page-Design?node-id=243%3A1)을 참고해주세요.  
 
 ### Design
-- [ ] Figma 프로토타입 제작 완료
+- [x] Figma 프로토타입 제작 완료
 
 ### Frontend
 - [ ] 메뉴 페이지(문제 풀이 제외) 구현 완료
