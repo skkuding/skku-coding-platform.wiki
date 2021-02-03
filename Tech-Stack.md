@@ -6,6 +6,7 @@
 
 ## Frontend
 - __Vue.js__: Frontend Framework (Javascript)
+- __BootstrapVue__: Frontend UI Component Library
 - __ESLint__: Javascript 코드 스타일
 - __KaTeX__: 수식 입력
 - __highlight.js__: 코드 하이라이팅
