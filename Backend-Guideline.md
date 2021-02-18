@@ -81,9 +81,8 @@ e2eb7154aaa3   postgres:10           "docker-entrypoint.s…"    21 seconds ago 
 ## Backend Test
 
 ```bash
+# 경로: skku-coding-platform/backend/
 > ./run_test.py
 ```
 
-장고의 test 모듈을 이용합니다. 각각의 App(account, announcement 등)에는 [tests.py](http://tests.py) 파일이 있고, testcase가 정의되어 있습니다. 
-
- github action를 통해 Test를 자동화하고 있고, master branch의 .github/workflows를 포함하여 pr 시 진행됩니다.
+Django의 test 모듈을 이용하여 테스트합니다. 각각의 App (account, announcement 등) 은 testcase가 정의되어 있는 `test.py`를 포함합니다. `./run_test.py` 시 정의된 `testcase`가 수행되며, 우리 프로젝트에서는 `master branch`의 `.github/workflows`를 포함하여 `pull request` 시 Test가 자동으로 진행됩니다.
