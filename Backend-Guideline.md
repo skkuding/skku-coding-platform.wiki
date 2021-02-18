@@ -55,7 +55,7 @@ https://docs.python.org/ko/3/library/venv.html
 
 ### 개발용 DB 생성
 
-도커 컨테이너가 아닌, 로컬에서 test를 진행하려면 개발용 DB를 띄워야 합니다. `init_db.sh` 를 실행하면 `oj-postgres-dev` 와 `oj-redis-dev`  두 개의 DB가 도커 컨테이너로 생성되는 것을 확인할 수 있습니
+도커 컨테이너가 아닌, 로컬에서 test를 진행하려면 개발용 DB를 띄워야 합니다. `init_db.sh` 를 실행하면 `oj-postgres-dev` 와 `oj-redis-dev`  두 개의 DB가 도커 컨테이너로 생성되는 것을 확인할 수 있습니다.
 
 ```bash
 # 경로: skku-coding-platform/backend/
