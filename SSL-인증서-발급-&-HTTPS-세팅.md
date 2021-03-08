@@ -36,21 +36,21 @@ $ sudo ls /etc/letsencrypt/live/npc.skku.edu
 ---
 
 ## 도커 컨테이너에 인증서 적용 🐳
-oj 서버는 다음 경로에 있는 인증서를 인식합니다: `/home/cj/oj/OnlineJudgeDeploy/data/backend/ssl`  
+oj 서버는 다음 경로에 있는 인증서를 인식합니다: `/home/dotoleeoak/plz/data/backend/ssl`  
 해당 경로로 이동하면 `server.crt`와 `server.key` 두 파일을 확인할 수 있습니다.  
 앞서 발급받은 인증서를 다음 명령어를 통해 이 경로로 복사합니다.
 ```sh
-$ sudo cp /etc/letsencrypt/live/npc.skku.edu/cert.pem /home/cj/oj/OnlineJudgeDeploy/data/backend/ssl/server.crt
-$ sudo cp /etc/letsencrypt/live/npc.skku.edu/privkey.pem /home/cj/oj/OnlineJudgeDeploy/data/backend/ssl/server.key
+$ sudo cp /etc/letsencrypt/live/npc.skku.edu/cert.pem /home/dotoleeoak/plz/data/backend/ssl/server.crt
+$ sudo cp /etc/letsencrypt/live/npc.skku.edu/privkey.pem /home/dotoleeoak/plz/data/backend/ssl/server.key
 ```
 
 변경된 인증서 내용을 도커 컨테이너에 적용합니다.
 ```sh
-$ docker exec -it oj-backend sh -c "cd /app/deploy; supervisorctl restart nginx"
+$ docker exec -it coding-platform sh -c "cd /app/deploy; supervisorctl restart nginx"
 ```
 
 ### HTTP -> HTTPS redirection
-강제로 HTTPS로 접속시키려면, `OnlineJudgeDeploy/docker-compose.yml` 파일에서 `FORCE_HTTPS=1`의 주석을 해제합니다. (# 제거)  
+강제로 HTTPS로 접속시키려면, `docker-compose.yml` 파일에서 `FORCE_HTTPS=1`의 주석을 해제합니다. (# 제거)  
 이후, 다음 명령어로 도커 컨테이너에 해당 내용을 적용합니다.
 ```sh
 $ docker-compose up -d
