@@ -28,6 +28,7 @@ frontend 부분만 미리 보려면 `yarn serve` 명령어를 이용하면 됩�
 ```
 
 이후 브라우저에서 [http://localhost:8080/](http://localhost:8080/)에 접속하면 됩니다.
+이미 8080 포트를 사용 중인 경우 `yarn serve --port 8880` 명령어를 사용해서 포트를 변경할 수 있습니다.
 
 ## 도커에 변경사항 반영하기
 
@@ -68,3 +69,7 @@ Github Packages는 Github에서 소프트웨어 패키지 호스팅을 위해 �
 
 우리 프로젝트에서는 `master branch`의 `frontend`에서 build한 `dist`폴더를 배포하고 있고,  
 배포된 폴더는 `coding-platform`의 `Dockerfile`에서 이미지 빌드 시 다운로드되어 서버의 프론트에 적용됩니다.
+
+### Tips
+
+Vue 개발용 크롬 확장 프로그램 ⇒ 크롬 웹 스토어의 Vue.js devtools를 이용하여, 크롬 개발자 도구를 통해 Vue로 만든 페이지를 쉽게 디버깅할 수 있습니다.
