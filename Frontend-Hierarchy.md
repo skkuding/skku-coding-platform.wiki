@@ -19,6 +19,9 @@ frontend
 └── static
     └── css
 ```
+## `babel.config.js`
+
+babel은 JavaScript Compiler로, [ECMAScript](https://youtu.be/wcsVjmHrUQg) 2015+로 작성된 코드를 구버전과 호환 가능하도록 변환해줍니다.
 
 ## `vue.config.js`
 
