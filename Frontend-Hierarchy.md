@@ -69,3 +69,53 @@ yarn에서 패키지 의존성 관리를 위해 자동 생성하는 파일입니
 - `store` : component간 공유 저장소 (vuex 기반)
 - `styles` : UI 스타일 (scss, less)
 - `utils` : 구현 시 필요한 함수, 상수 등의 유틸리티
+
+---
+
+## `pages` 폴더 구조
+
+실제 웹페이지의 구현 내용은 모두 pages 폴더에 있습니다. 
+
+admin과 oj로 분할되어 있으며, 각 폴더 내용은 다음과 같습니다.
+
+```bash
+pages
+├── admin
+│   ├── App.vue
+│   ├── api.js
+│   ├── components
+│   ├── index.html
+│   ├── index.js
+│   ├── router.js
+│   ├── style.less
+│   └── views
+└── oj
+    ├── App.vue
+    ├── api.js
+    ├── components
+    ├── index.html
+    ├── index.js
+    ├── router
+    └── views
+```
+
+##### `App.vue` , `index.js` , `index.html`
+
+가장 상위에 존재하는 파일로, 모든 페이지에 공통적으로 적용되는 레이아웃이나 사용될 패키지 등을 정의합니다.
+
+##### `api.js`
+
+페이지에서 사용될 API를 함수로 정의해둔 파일입니다.
+각 페이지에서 axios를 이용하여 API를 쉽게 호출할 수 있도록 합니다.
+
+##### `router`
+
+URL을 정의한 파일입니다. 입력된 URL에 대해 연결할 Vue 페이지를 정의합니다.
+
+##### `components`
+
+Vue 페이지에 공통적으로 사용될 component들입니다.
+
+##### `views`
+
+실제로 웹 상에서 렌더링될 Vue 페이지들입니다.
