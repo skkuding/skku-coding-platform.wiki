@@ -36,6 +36,7 @@ frontend 부분만 미리 보려면 `yarn serve` 명령어를 이용하면 됩�
 다음 명령어를 `frontend` 디렉토리에서 입력해주세요.
 
 ```bash
+> yarn dll
 > yarn build
 > find ./dist -name "*.*" -type f -exec sed -i "s/__STATIC_CDN_HOST__\///g" {} \;
 > docker cp dist coding-platform:/app
