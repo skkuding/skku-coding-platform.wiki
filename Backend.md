@@ -19,6 +19,7 @@ pip3 install -r deploy/requirements.txt
 ### 개발용 db 생성 및 migrate
 
 ```shell
+# 경로: skku-coding-platform/backend/
 ./init_db.sh
 python3 manage.py migrate
 ```
