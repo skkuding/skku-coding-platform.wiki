@@ -9,6 +9,7 @@ echo $(cat /dev/urandom | head -1 | md5sum | head -c 32) > data/config/secret.ke
 ### 가상환경 생성 및 활성화, 필요한 패키지 설치
 
 ```shell
+# 경로: skku-coding-platform/backend/
 python3 -m venv venv
 source venv/bin/activate
 pip3 install -r deploy/requirements.txt
