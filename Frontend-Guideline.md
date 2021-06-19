@@ -2,6 +2,40 @@
 
 ## 환경 세팅
 
+### nvm 설치
+nvm은 Node Version Manager의 약자로, nodejs의 버전을 관리합니다. 우리는 nvm으로 nodejs와 npm을 설치할 예정입니다.
+다음 명령어로 nvm을 설치합니다. 
+
+```bash
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
+# or
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
+```
+
+이후 `~/.bashrc`(또는 `~/.zshrc`, `~/.bash_profile` 등)를 실행하여 변경사항을 적용하고 정상적으로 설치가 되었는지 확인합니다.
+
+```bash
+> source ~/.bashrc
+> nvm --version
+0.38.0
+```
+
+### npm 설치
+npm은 node 패키지 관리 툴입니다. 다만 우리 프로젝트에서는 npm 대신 yarn을 사용하므로, npm은 yarn을 설치하기 위한 용도로만 사용합니다.
+다음 명령어로 npm의 LTS(Long Term Support, 장기지원) 버전을 설치합니다.
+
+```bash
+> nvm install --lts
+```
+
+설치가 정상적으로 완료되었는지 확인합니다.
+
+```bash
+> npm --version
+6.14.13
+```
+
+### yarn 설치
 node 패키지 관리는 yarn을 이용해서 이루어지고 있습니다. 다음 명령어로 yarn을 설치해주세요.
 
 ```bash
