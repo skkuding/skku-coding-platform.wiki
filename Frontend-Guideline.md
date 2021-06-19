@@ -15,9 +15,9 @@ wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
 이후 `~/.bashrc`(또는 `~/.zshrc`, `~/.bash_profile` 등)를 실행하여 변경사항을 적용하고 정상적으로 설치가 되었는지 확인합니다.
 
 ```bash
-> source ~/.bashrc
-> nvm --version
-0.38.0
+source ~/.bashrc
+nvm --version
+# 0.38.0
 ```
 
 ### npm 설치
@@ -25,30 +25,30 @@ npm은 node 패키지 관리 툴입니다. 다만 우리 프로젝트에서는 n
 다음 명령어로 npm의 LTS(Long Term Support, 장기지원) 버전을 설치합니다.
 
 ```bash
-> nvm install --lts
+nvm install --lts
 ```
 
 설치가 정상적으로 완료되었는지 확인합니다.
 
 ```bash
-> npm --version
-6.14.13
+npm --version
+# 6.14.13
 ```
 
 ### yarn 설치
 node 패키지 관리는 yarn을 이용해서 이루어지고 있습니다. 다음 명령어로 yarn을 설치해주세요.
 
 ```bash
-> npm install -g yarn
+npm install -g yarn
 ```
 
 Git repository를 clone하고, yarn으로 node 패키지를 설치해주세요.  
 이미 clone한 경우 다시 clone할 필요는 없습니다.
 
 ```bash
-> git clone https://github.com/skku-npc/skku-coding-platform.git
-> cd skku-coding-platform/frontend
-> yarn install
+git clone https://github.com/skku-npc/skku-coding-platform.git
+cd skku-coding-platform/frontend
+yarn install
 ```
 
 ## 실행 방법
@@ -58,7 +58,7 @@ frontend 부분만 미리 보려면 `yarn serve` 명령어를 이용하면 됩�
 (script를 잠시 수정해서 정상적으로 동작되는 것처럼 할 수도 있습니다)
 
 ```bash
-> yarn serve
+yarn serve
 ```
 
 이후 브라우저에서 [http://localhost:8080/](http://localhost:8080/)에 접속하면 됩니다.
@@ -70,10 +70,10 @@ frontend 부분만 미리 보려면 `yarn serve` 명령어를 이용하면 됩�
 다음 명령어를 `frontend` 디렉토리에서 입력해주세요.
 
 ```bash
-> yarn dll  # First time only
-> yarn build
-> find ./dist -name "*.*" -type f -exec sed -i "s/__STATIC_CDN_HOST__\///g" {} \;
-> docker cp dist coding-platform:/app
+yarn dll    # First time only
+yarn build
+find ./dist -name "*.*" -type f -exec sed -i "s/__STATIC_CDN_HOST__\///g" {} \;
+docker cp dist coding-platform:/app
 ```
 
 이후 브라우저에서 [http://localhost/](http://localhost/)에 접속하면 됩니다.
@@ -84,14 +84,14 @@ frontend 부분만 미리 보려면 `yarn serve` 명령어를 이용하면 됩�
 빌드 전 별도로 코드 스타일 검사만 진행하고 싶다면, 다음 명령어를 실행해서 수정이 필요한 부분을 확인해주세요.
 
 ```bash
-> yarn lint
+yarn lint
 ```
 
 아래의 명령어 실행 시 코드 스타일 검사와 동시에 자동으로 고칠 수 있습니다.  
 명령어를 실행한 이후에도 수정이 필요한 부분이 있다면 수동으로 고쳐주세요.
 
 ```bash
-> yarn lint --fix
+yarn lint --fix
 ```
 
 ## Frontend Hierarchy
