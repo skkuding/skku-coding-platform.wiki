@@ -31,6 +31,7 @@ SKKU Coding Platform은 총 4개의 컨테이너를 구동합니다. 아래 그�
 ```bash
 # frontend 반영
 > yarn build
+> find ./dist -name "*.*" -type f -exec sed -i "s/__STATIC_CDN_HOST__\///g" {} \;
 > docker cp dist coding-platform:/app
 
 # backend 반영 (예: problem 폴더 내용)
