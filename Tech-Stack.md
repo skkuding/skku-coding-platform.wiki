@@ -1,6 +1,7 @@
 ## Backend
 - __Django__: Backend Framework (Python)
-- __PostgreSQL__: 데이터베이스
+- __PostgreSQL__: 관계형 데이터베이스
+- __Redis__: Cache용 비관계형 데이터베이스
 - __Nginx__: Web Server
 - __Flake8__: Python 코드 스타일
 
