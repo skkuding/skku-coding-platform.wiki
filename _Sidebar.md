@@ -19,8 +19,8 @@
 
 ### API Document
 - [account](https://github.com/skku-npc/skku-coding-platform/wiki/APIdocs-account)
-- announcement
-- conf
-- contest
-- problem
-- submission
+- [announcement](https://github.com/skku-npc/skku-coding-platform/wiki/APIdocs-announcement)
+- [conf](https://github.com/skku-npc/skku-coding-platform/wiki/APIdocs-conf)
+- [contest](https://github.com/skku-npc/skku-coding-platform/wiki/APIdocs-contest)
+- [problem](https://github.com/skku-npc/skku-coding-platform/wiki/APIdocs-problem)
+- [submission](https://github.com/skku-npc/skku-coding-platform/wiki/APIdocs-submission)
