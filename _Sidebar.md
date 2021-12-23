@@ -18,9 +18,9 @@
 - [Docker](https://github.com/skku-npc/skku-coding-platform/wiki/Docker-Guideline)
 
 ### API Document
-- [account](https://github.com/skku-npc/skku-coding-platform/wiki/APIdocs-account)
-- [announcement](https://github.com/skku-npc/skku-coding-platform/wiki/APIdocs-announcement)
-- [conf](https://github.com/skku-npc/skku-coding-platform/wiki/APIdocs-conf)
-- [contest](https://github.com/skku-npc/skku-coding-platform/wiki/APIdocs-contest)
-- [problem](https://github.com/skku-npc/skku-coding-platform/wiki/APIdocs-problem)
-- [submission](https://github.com/skku-npc/skku-coding-platform/wiki/APIdocs-submission)
+- [account](https://github.com/skku-npc/skku-coding-platform/wiki/Account)
+- [announcement](https://github.com/skku-npc/skku-coding-platform/wiki/Announcement)
+- [conf](https://github.com/skku-npc/skku-coding-platform/wiki/Conf)
+- [contest](https://github.com/skku-npc/skku-coding-platform/wiki/Contest)
+- [problem](https://github.com/skku-npc/skku-coding-platform/wiki/Problem)
+- [submission](https://github.com/skku-npc/skku-coding-platform/wiki/Submission)
