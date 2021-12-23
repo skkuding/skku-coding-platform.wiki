@@ -18,7 +18,7 @@
 - [Docker](https://github.com/skku-npc/skku-coding-platform/wiki/Docker-Guideline)
 
 ### API Document
-- account
+- [account](https://github.com/skku-npc/skku-coding-platform/wiki/APIdocs-account)
 - announcement
 - conf
 - contest
