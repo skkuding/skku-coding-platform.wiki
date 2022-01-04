@@ -71,7 +71,6 @@ yarn serve
 
 ```bash
 yarn build
-find ./dist -name "*.*" -type f -exec sed -i "s/__STATIC_CDN_HOST__\///g" {} \;
 docker cp dist coding-platform:/app
 ```
 
